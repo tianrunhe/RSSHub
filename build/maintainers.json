@@ -1327,6 +1327,20 @@
     "Fatpandac",
     "pseudoyu"
   ],
+  "/jandan/:category/:type?": [
+    "kobemtl",
+    "Xuanwo",
+    "xyqfer",
+    "9uanhuo",
+    "nczitzk",
+    "pseudoyu"
+  ],
+  "/jandan/": [
+    "lonelykid",
+    "nczitzk",
+    "bigfei",
+    "pseudoyu"
+  ],
   "/jin10/category/:id": [
     "laampui"
   ],
@@ -1489,6 +1503,9 @@
   ],
   "/openalex/:journals/:type?/:ids?": [
     "emdoe"
+  ],
+  "/opensourceforu/:category?": [
+    "Rjnishant530"
   ],
   "/openwrt/releases/:brand/:model": [
     "DIYgod"
@@ -2021,6 +2038,12 @@
   ],
   "/myfans/user/:username": [
     "TonyRL"
+  ],
+  "/nanshanmuseum/consultIndex/:type": [
+    "magazian"
+  ],
+  "/nanshanmuseum/exhibition/topicList/:type": [
+    "magazian"
   ],
   "/nicovideo/mylist/:id": [
     "esperecyan"
@@ -4318,6 +4341,9 @@
   "/elecfans/soft/:atype": [
     "tian051011"
   ],
+  "/electronicsforu/:category?": [
+    "Rjnishant530"
+  ],
   "/elevenlabs/blog": [
     "ljh12138164"
   ],
@@ -4532,25 +4558,6 @@
   ],
   "/funresearch/grants": [
     "DIYgod"
-  ],
-  "/futunn/live/:lang?": [
-    "kennyfong19931"
-  ],
-  "/futunn/video": [
-    "kennyfong19931"
-  ],
-  "/futunn/main": [
-    "Wsine",
-    "nczitzk",
-    "kennyfong19931"
-  ],
-  "/futunn/": [
-    "Wsine",
-    "nczitzk",
-    "kennyfong19931"
-  ],
-  "/futunn/topic/:id": [
-    "kennyfong19931"
   ],
   "/fx-markets/:channel": [
     "mikkkee"
@@ -5868,6 +5875,9 @@
   "/linovelib/volume/:id": [
     "rkscv"
   ],
+  "/liquidai/blog": [
+    "ljh12138164"
+  ],
   "/liquipedia/counterstrike/matches/:team": [
     "CookiePieWw"
   ],
@@ -5891,6 +5901,9 @@
   ],
   "/liveuamap/:region?": [
     "CoderSherlock"
+  ],
+  "/lmsys/blog": [
+    "ljh12138164"
   ],
   "/lntu/jwnews": [
     "ikvarxt"
@@ -8455,6 +8468,9 @@
   "/thehindu/topic/:topic": [
     "TonyRL"
   ],
+  "/thelastboringslide/challenge": [
+    "Rjnishant530"
+  ],
   "/theverge/:hub?": [
     "HenryQW",
     "vbali"
@@ -10654,6 +10670,20 @@
     "TigerCubDen",
     "SkyNetX007"
   ],
+  "/futunn/live/:lang?": [
+    "kennyfong19931"
+  ],
+  "/futunn/video": [
+    "kennyfong19931"
+  ],
+  "/futunn/main": [
+    "Wsine",
+    "nczitzk",
+    "kennyfong19931"
+  ],
+  "/futunn/topic/:id": [
+    "kennyfong19931"
+  ],
   "/gamer/ani/anime/:sn": [
     "maple3142",
     "pseudoyu"
@@ -11141,6 +11171,9 @@
   "/gov/shenzhen/yantian/ytjsj/:caty?": [
     "nuomi1"
   ],
+  "/gov/shenzhen/zjj/gkmlpt/:caty?": [
+    "nuomi1"
+  ],
   "/gov/shenzhen/hrss/szksy/:caty/:page?": [
     "zlasd"
   ],
@@ -11409,20 +11442,6 @@
   ],
   "/iplaysoft/tag/:slug": [
     "cscnk52"
-  ],
-  "/jandan/": [
-    "lonelykid",
-    "nczitzk",
-    "bigfei",
-    "pseudoyu"
-  ],
-  "/jandan/:category/:type?": [
-    "kobemtl",
-    "Xuanwo",
-    "xyqfer",
-    "9uanhuo",
-    "nczitzk",
-    "pseudoyu"
   ],
   "/japanpost/track/:reqCode/:locale?": [
     "tuzi3040"
@@ -12114,6 +12133,9 @@
   "/queshu/sale": [
     "kt286"
   ],
+  "/restofworld/latest": [
+    "ljh12138164"
+  ],
   "/ruancan/category/:category?": [
     "nczitzk"
   ],
@@ -12271,6 +12293,9 @@
   "/subhd/zu/:category?": [
     "nczitzk"
   ],
+  "/supabase/blog": [
+    "ljh12138164"
+  ],
   "/suumo/chintai/:pref/:city/:page?": [
     "pseudoyu"
   ],
@@ -12396,6 +12421,9 @@
   ],
   "/tongji/bks": [
     "shiquda"
+  ],
+  "/tongji/cs": [
+    "MXH814"
   ],
   "/tongji/gs": [
     "sitdownkevin"
@@ -12829,6 +12857,12 @@
   "/pixiv/user/novels/:id/:full_content?": [
     "TonyRL",
     "Tsuyumi25"
+  ],
+  "/sherwood/news": [
+    "ljh12138164"
+  ],
+  "/sherwood/snacks": [
+    "ljh12138164"
   ],
   "/sobooks/date/:date?": [
     "nczitzk"
