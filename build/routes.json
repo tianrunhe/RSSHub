@@ -99149,6 +99149,37 @@
     "url": "oo-software.com",
     "lang": "en"
   },
+  "openclaw": {
+    "routes": {
+      "/releases": {
+        "path": "/releases",
+        "categories": [
+          "program-update"
+        ],
+        "example": "/openclaw/releases",
+        "url": "docs.openclaw.ai/releases",
+        "radar": [
+          {
+            "source": [
+              "docs.openclaw.ai/releases"
+            ],
+            "target": "/releases"
+          }
+        ],
+        "name": "Release Notes",
+        "maintainers": [
+          "xbot"
+        ],
+        "description": "Each entry includes the summary from the official release notes index and a link to the full notes.",
+        "location": "releases.ts",
+        "module": "() => import('@/routes/openclaw/releases.ts')"
+      }
+    },
+    "apiRoutes": {},
+    "name": "OpenClaw",
+    "url": "docs.openclaw.ai",
+    "lang": "en"
+  },
   "openrice": {
     "routes": {
       "/:lang/hongkong/voting/top/:categoryKey": {
@@ -127552,6 +127583,42 @@
     "apiRoutes": {},
     "name": "VICE",
     "url": "vice.com",
+    "lang": "en"
+  },
+  "videogameschronicle": {
+    "routes": {
+      "/latest": {
+        "path": "/latest",
+        "name": "Latest articles",
+        "example": "/videogameschronicle/latest",
+        "url": "www.videogameschronicle.com",
+        "categories": [
+          "game"
+        ],
+        "description": "Full articles from the official feed, including news, guides, reviews, and features.",
+        "zh": {
+          "name": "最新文章",
+          "description": "补全官方订阅中的游戏新闻、攻略、评测和专题正文。"
+        },
+        "maintainers": [
+          "ljh12138164"
+        ],
+        "radar": [
+          {
+            "source": [
+              "www.videogameschronicle.com/",
+              "www.videogameschronicle.com/feed/"
+            ],
+            "target": "/latest"
+          }
+        ],
+        "location": "latest.ts",
+        "module": "() => import('@/routes/videogameschronicle/latest.ts')"
+      }
+    },
+    "apiRoutes": {},
+    "name": "VGC (Video Games Chronicle)",
+    "url": "videogameschronicle.com",
     "lang": "en"
   },
   "vimeo": {

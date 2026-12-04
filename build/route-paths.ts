@@ -2676,6 +2676,7 @@ export type RoutePath =
   | `/openai/news`
   | `/openai/research`
   | `/openalex/:journals/:type?/:ids?`
+  | `/openclaw/releases`
   | `/openrice/:lang/hongkong/explore/chart/:category`
   | `/openrice/:lang/hongkong/offers`
   | `/openrice/:lang/hongkong/promos`
@@ -3671,6 +3672,7 @@ export type RoutePath =
   | `/vertikal/latest`
   | `/vgnlab/`
   | `/vice/topic/:topic/:language?`
+  | `/videogameschronicle/latest`
   | `/vimeo/category/:category/:staffpicks?`
   | `/vimeo/channel/:channel`
   | `/vimeo/user/:username/:cat?`
