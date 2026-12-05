@@ -14016,20 +14016,6 @@
       }
     ]
   },
-  "bjx.com.cn": {
-    "_name": "北极星电力网",
-    "huanbao": [
-      {
-        "title": "环保要闻",
-        "docs": "https://docs.rsshub.app/routes/bjx",
-        "source": [
-          "/yw",
-          "/"
-        ],
-        "target": "/bjx/huanbao"
-      }
-    ]
-  },
   "blizzard.cn": {
     "_name": "Blizzard",
     "ow": [
@@ -24165,6 +24151,19 @@
           "/"
         ],
         "target": "/gq/news"
+      }
+    ]
+  },
+  "gq.com.tw": {
+    "_name": "GQ",
+    "www": [
+      {
+        "title": "台灣",
+        "docs": "https://docs.rsshub.app/routes/gq",
+        "source": [
+          "/:category/:subcategory"
+        ],
+        "target": "/gq/tw/:category/:subcategory?"
       }
     ]
   },
@@ -48645,6 +48644,17 @@
   },
   "tencent.com": {
     "_name": "腾讯",
+    "hunyuan": [
+      {
+        "title": "Hunyuan Research",
+        "docs": "https://docs.rsshub.app/routes/tencent",
+        "source": [
+          "/research",
+          "/blog"
+        ],
+        "target": "/tencent/hunyuan/research"
+      }
+    ],
     "cloud": [
       {
         "title": "开发者社区专栏",
@@ -53752,6 +53762,20 @@
           "/column/:column"
         ],
         "target": "/bjnews/column/:column"
+      }
+    ]
+  },
+  "bjx.com.cn": {
+    "_name": "北极星电力网",
+    "huanbao": [
+      {
+        "title": "环保要闻",
+        "docs": "https://docs.rsshub.app/routes/bjx",
+        "source": [
+          "/yw",
+          "/"
+        ],
+        "target": "/bjx/huanbao"
       }
     ]
   },

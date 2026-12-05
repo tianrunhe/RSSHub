@@ -1575,6 +1575,7 @@ export type RoutePath =
   | `/gov/zj/zfcg/:code?`
   | `/govopendata/xinwenlianbo`
   | `/gq/news`
+  | `/gq/tw/:category/:subcategory?`
   | `/grainoil/:category/:id`
   | `/grand-challenge/challenges`
   | `/grand-challenge/user/:id`
@@ -3409,6 +3410,7 @@ export type RoutePath =
   | `/temposmart/estates/:pref?/:district?`
   | `/tenant-shop/chintai/:pref?/:type?`
   | `/tencent/cloud/developer/column/:categoryId?`
+  | `/tencent/hunyuan/research/:lang?`
   | `/tencent/news/author/:mid`
   | `/tencent/pvp/newsindex/:type`
   | `/tencent/qcloud/mlvb/changelog`
