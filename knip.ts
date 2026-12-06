@@ -3,6 +3,8 @@ import path from 'node:path';
 
 import type { KnipConfig } from 'knip';
 
+import vercelConfig from './vercel.json' with { type: 'json' };
+
 // Route modules are loaded by directory import (see lib/registry-dev.ts and scripts/workflow/build-routes.ts),
 // so only files exporting `route` or `apiRoute`, and files named namespace.ts, are real entries; everything else must be imported.
 // A misnamed namespace file (e.g. namaspace.ts) is therefore reported as an unused file.
@@ -13,6 +15,8 @@ const routeEntries = fs
     .filter((entry) => entry.isFile() && /\.tsx?$/.test(entry.name) && !/\.test\.tsx?$/.test(entry.name))
     .map((entry) => path.join(entry.parentPath, entry.name).replaceAll('\\', '/'))
     .filter((file) => file.endsWith('/namespace.ts') || routeEntryPattern.test(fs.readFileSync(file, 'utf8')));
+
+const vercelInstallScript = 'scripts/vercel-install.mjs';
 
 const config: KnipConfig = {
     entry: [
@@ -32,6 +36,8 @@ const config: KnipConfig = {
         'scripts/workflow/test-route/{identify,test}.mjs',
         // Copied into the image and run by the Dockerfile
         'scripts/docker/minify-docker.js',
+        // Invoked by Vercel during deployment
+        ...('installCommand' in vercelConfig && vercelConfig.installCommand === `node ${vercelInstallScript}` ? [`${vercelInstallScript}!`] : []),
     ],
     project: ['lib/**/*.{ts,tsx}!', 'scripts/**/*.{ts,js,mjs}'],
     // Also report unused exports of entry files; scripts/knip-preprocessor.ts drops the ones the route registry reads

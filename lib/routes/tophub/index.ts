@@ -58,22 +58,20 @@ async function handler(ctx) {
 
     const title = [container.find('.cc-cd-lb span').first().text().trim(), container.find('.cc-cd-sb-st').first().text().trim()].filter(Boolean).join(' - ');
 
-    const out = await Promise.all(
-        container
-            .find('.cc-cd-cb-l > a')
-            .toArray()
-            .filter((element) => shouldIncludeItem($(element).find('.e').text().trim(), threshold))
-            .map((e) => {
-                const itemTitle = $(e).find('.t').text().trim();
-                const itemLink = $(e).attr('href');
-                const heatRate = $(e).find('.e').text().trim();
+    const out = container
+        .find('.cc-cd-cb-l > a')
+        .toArray()
+        .filter((element) => shouldIncludeItem($(element).find('.e').text().trim(), threshold))
+        .map((e) => {
+            const itemTitle = $(e).find('.t').text().trim();
+            const itemLink = $(e).attr('href');
+            const heatRate = $(e).find('.e').text().trim();
 
-                return {
-                    title: heatRate ? `${itemTitle} (${heatRate})` : itemTitle,
-                    link: itemLink ? new URL(itemLink, rootUrl).href : link,
-                };
-            })
-    );
+            return {
+                title: heatRate ? `${itemTitle} (${heatRate})` : itemTitle,
+                link: itemLink ? new URL(itemLink, rootUrl).href : link,
+            };
+        });
 
     return {
         title,
