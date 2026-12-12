@@ -229,6 +229,10 @@
     "DIYgod",
     "DFobain"
   ],
+  "/foreverblog/feeds": [
+    "7Wate",
+    "a180285"
+  ],
   "/forwardfuture/daily": [
     "ovo-Tim"
   ],
@@ -565,9 +569,6 @@
   ],
   "/deltaio/blog": [
     "RengarLee"
-  ],
-  "/dianping/user/:id": [
-    "pseudoyu"
   ],
   "/dockerhub/build/:owner/:image/:tag?": [
     "HenryQW"
@@ -2242,6 +2243,9 @@
   ],
   "/zuvio/student5/boards": [
     "TonyRL"
+  ],
+  "/dianping/user/:id": [
+    "pseudoyu"
   ],
   "/fanfou/home_timeline": [
     "junbaor"
@@ -6296,6 +6300,9 @@
   ],
   "/naceweb/blog/:sort?": [
     "nczitzk"
+  ],
+  "/nahs/jcyj/:category?": [
+    "pseudoyu"
   ],
   "/namoc/zhanlan": [
     "magazian"
