@@ -1021,9 +1021,6 @@
   "/tqyb/tfxtq": [
     "Fatpandac"
   ],
-  "/tvb/news/:category?/:language?": [
-    "nczitzk"
-  ],
   "/uptimerobot/rss/:id/:routeParams?": [
     "Rongronggg9"
   ],
@@ -1678,6 +1675,9 @@
   ],
   "/trakt/collection/:username": [
     "hoilc"
+  ],
+  "/tvb/news/:category?/:language?": [
+    "nczitzk"
   ],
   "/tver/series/:id": [
     "yuikisaito"
@@ -2661,19 +2661,6 @@
   ],
   "/anquanke/:category/:fulltext?": [
     "qwertyuiop6"
-  ],
-  "/anthropic/engineering": [
-    "TonyRL"
-  ],
-  "/anthropic/news": [
-    "etShaw-zh",
-    "goestav"
-  ],
-  "/anthropic/red": [
-    "shoeper"
-  ],
-  "/anthropic/research": [
-    "ttttmr"
   ],
   "/anytxt/release-notes": [
     "nczitzk"
@@ -9959,6 +9946,19 @@
   "/amd/press-releases/:language?": [
     "ljh12138164"
   ],
+  "/anthropic/engineering": [
+    "TonyRL"
+  ],
+  "/anthropic/news": [
+    "etShaw-zh",
+    "goestav"
+  ],
+  "/anthropic/red": [
+    "shoeper"
+  ],
+  "/anthropic/research": [
+    "ttttmr"
+  ],
   "/apnews/sitemap/:route": [
     "zoenglinghou",
     "mjysci",
@@ -11315,6 +11315,9 @@
   "/gov/zhejiang/gwy/:category?/:column?": [
     "nczitzk"
   ],
+  "/gov/zhengce/zhengceku/:department": [
+    "zxx-457"
+  ],
   "/gov/zhengce/govall/:advance?": [
     "ciaranchen"
   ],
@@ -11323,9 +11326,6 @@
   ],
   "/gov/zhengce/wenjian/:pcodeJiguan?": [
     "ciaranchen"
-  ],
-  "/gov/zhengce/zhengceku/:department": [
-    "zxx-457"
   ],
   "/gov/zhengce/zuixin": [
     "SettingDust",
