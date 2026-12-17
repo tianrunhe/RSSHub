@@ -16273,116 +16273,6 @@ export default {
     "url": "jandan.net",
     "lang": "zh-CN"
   },
-  "jin10": {
-    "routes": {
-      "/category/:id": {
-        "path": "/category/:id",
-        "categories": [
-          "finance"
-        ],
-        "view": 5,
-        "example": "/jin10/category/36",
-        "parameters": {
-          "id": "分类id，见下表"
-        },
-        "description": "| Name             | ID  |\n| ---------------- | --- |\n| 贵金属           | 1   |\n| 黄金             | 2   |\n| 白银             | 3   |\n| 钯金             | 4   |\n| 铂金             | 5   |\n| 石油             | 6   |\n| WTI 原油         | 7   |\n| 布伦特原油       | 8   |\n| 欧佩克           | 9   |\n| 页岩气           | 10  |\n| 原油市场报告     | 11  |\n| 外汇             | 12  |\n| 欧元             | 13  |\n| 英镑             | 14  |\n| 日元             | 15  |\n| 美元             | 16  |\n| 瑞郎             | 17  |\n| 人民币           | 18  |\n| 期货             | 36  |\n| 油脂油料         | 145 |\n| 钢矿             | 146 |\n| 煤炭             | 147 |\n| 化工             | 148 |\n| 有色             | 149 |\n| 谷物             | 150 |\n| 糖棉果蛋         | 151 |\n| 生猪             | 152 |\n| 碳排放           | 154 |\n| 数字货币         | 19  |\n| 数字人民币       | 107 |\n| 科技             | 22  |\n| 手机             | 23  |\n| 电动汽车         | 39  |\n| 芯片             | 40  |\n| 中国突破         | 41  |\n| 5G               | 42  |\n| 量子计算         | 43  |\n| 航空航天         | 158 |\n| 元宇宙           | 165 |\n| 人工智能         | 168 |\n| 地缘局势         | 24  |\n| 缅甸局势         | 44  |\n| 印巴纷争         | 45  |\n| 中东风云         | 46  |\n| 阿富汗局势       | 155 |\n| 俄乌冲突         | 167 |\n| 人物             | 25  |\n| 鲍威尔           | 47  |\n| 马斯克           | 48  |\n| 拉加德           | 49  |\n| 特朗普           | 50  |\n| 拜登             | 51  |\n| 巴菲特           | 157 |\n| 央行             | 26  |\n| 美联储           | 53  |\n| 中国央行         | 54  |\n| 欧洲央行         | 55  |\n| 日本央行         | 56  |\n| 货币政策调整     | 137 |\n| 英国央行         | 141 |\n| 澳洲联储         | 159 |\n| 新西兰联储       | 160 |\n| 加拿大央行       | 161 |\n| 美股             | 27  |\n| 财报             | 59  |\n| Reddit 散户动态  | 60  |\n| 个股动态         | 108 |\n| 港股             | 28  |\n| 美股回港         | 61  |\n| 交易所动态       | 62  |\n| 指数动态         | 63  |\n| 个股动态         | 109 |\n| A 股             | 29  |\n| 美股回 A         | 64  |\n| 券商分析         | 65  |\n| 板块异动         | 66  |\n| 大盘动态         | 67  |\n| 南北资金         | 68  |\n| 亚盘动态         | 69  |\n| IPO 信息         | 70  |\n| 个股动态         | 110 |\n| 北交所           | 166 |\n| 基金             | 30  |\n| 投行机构         | 31  |\n| 标普、惠誉、穆迪 | 71  |\n| 美银             | 72  |\n| 高盛             | 112 |\n| 疫情             | 32  |\n| 疫苗动态         | 73  |\n| 确诊数据         | 74  |\n| 新冠药物         | 113 |\n| 债券             | 33  |\n| 政策             | 34  |\n| 中国             | 75  |\n| 美国             | 76  |\n| 欧盟             | 77  |\n| 日本             | 78  |\n| 贸易、关税       | 79  |\n| 碳中和           | 80  |\n| 中国香港         | 81  |\n| 英国             | 120 |\n| 房地产动态       | 156 |\n| 经济数据         | 35  |\n| 中国             | 82  |\n| 美国             | 83  |\n| 欧盟             | 84  |\n| 日本             | 85  |\n| 公司             | 37  |\n| 特斯拉           | 86  |\n| 苹果             | 90  |\n| 独角兽           | 91  |\n| 谷歌             | 92  |\n| 华为             | 93  |\n| 阿里巴巴         | 94  |\n| 小米             | 95  |\n| 字节跳动         | 116 |\n| 腾讯             | 117 |\n| 微软             | 118 |\n| 百度             | 119 |\n| 美团             | 162 |\n| 滴滴             | 163 |\n| 中国恒大         | 164 |\n| 灾害事故         | 38  |\n| 地震             | 96  |\n| 爆炸             | 97  |\n| 海啸             | 98  |\n| 寒潮             | 99  |\n| 洪涝             | 100 |\n| 火灾             | 101 |\n| 矿难             | 102 |\n| 枪击案           | 103 |",
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": false,
-          "antiCrawler": false,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "radar": [
-          {
-            "source": [
-              "jin10.com/"
-            ],
-            "target": ""
-          }
-        ],
-        "name": "分类快讯",
-        "maintainers": [
-          "laampui"
-        ],
-        "url": "jin10.com/",
-        "location": "category.ts",
-        "module": () => import('@/routes/jin10/category.ts')
-      },
-      "/:important?": {
-        "path": "/:important?",
-        "categories": [
-          "finance"
-        ],
-        "view": 5,
-        "example": "/jin10",
-        "parameters": {
-          "important": "只看重要，任意值开启，留空关闭"
-        },
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": false,
-          "antiCrawler": false,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "radar": [
-          {
-            "source": [
-              "jin10.com/"
-            ],
-            "target": ""
-          }
-        ],
-        "name": "市场快讯",
-        "maintainers": [
-          "laampui"
-        ],
-        "url": "jin10.com/",
-        "location": "index.ts",
-        "module": () => import('@/routes/jin10/index.ts')
-      },
-      "/topic/:id": {
-        "path": "/topic/:id",
-        "categories": [
-          "finance"
-        ],
-        "view": 0,
-        "example": "/jin10/topic/397",
-        "parameters": {
-          "id": "N"
-        },
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": false,
-          "antiCrawler": false,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "radar": [
-          {
-            "source": [
-              "xnews.jin10.com/topic/:id"
-            ]
-          }
-        ],
-        "name": "主题文章",
-        "maintainers": [
-          "miles170"
-        ],
-        "url": "jin10.com/",
-        "location": "topic.ts",
-        "module": () => import('@/routes/jin10/topic.ts')
-      }
-    },
-    "apiRoutes": {},
-    "name": "金十数据",
-    "url": "jin10.com",
-    "lang": "zh-CN"
-  },
   "jingzhengu": {
     "routes": {
       "/news": {
@@ -20201,6 +20091,98 @@ export default {
     "url": "tver.jp",
     "lang": "ja"
   },
+  "unitree": {
+    "routes": {
+      "/news/:lang?": {
+        "path": "/news/:lang?",
+        "name": "News",
+        "url": "www.unitree.com/cn/news",
+        "example": "/unitree/news",
+        "categories": [
+          "new-media"
+        ],
+        "view": 0,
+        "maintainers": [
+          "chaster987"
+        ],
+        "parameters": {
+          "lang": {
+            "description": "Site language edition (`cn` for Chinese, `en` for English).",
+            "default": "cn",
+            "options": [
+              {
+                "value": "cn",
+                "label": "中文 (unitree.com/cn/news)"
+              },
+              {
+                "value": "en",
+                "label": "English (unitree.com/news)"
+              }
+            ]
+          }
+        },
+        "description": "Full-text official news and media coverage from Unitree Robotics (`cn` by default, or `en` for the English edition), supporting the common `limit` parameter.",
+        "zh": {
+          "name": "新闻中心",
+          "parameters": {
+            "lang": {
+              "description": "站点语言版本（默认 `cn` 对应中文站，`en` 对应英文站）。",
+              "default": "cn",
+              "options": [
+                {
+                  "value": "cn",
+                  "label": "中文 (unitree.com/cn/news)"
+                },
+                {
+                  "value": "en",
+                  "label": "English (unitree.com/news)"
+                }
+              ]
+            }
+          },
+          "description": "获取宇树科技官方新闻中心全文内容（默认中文站 `cn`，传入 `en` 可切换至英文站），支持通用 `limit` 参数。"
+        },
+        "radar": [
+          {
+            "title": "News (CN)",
+            "source": [
+              "www.unitree.com/cn/news",
+              "www.unitree.com/cn/news/:id"
+            ],
+            "target": "/news/cn"
+          },
+          {
+            "title": "News (EN)",
+            "source": [
+              "www.unitree.com/news",
+              "www.unitree.com/news/:id"
+            ],
+            "target": "/news/en"
+          }
+        ],
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": true,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false,
+          "supportRadar": true
+        },
+        "location": "news.ts",
+        "module": () => import('@/routes/unitree/news.ts')
+      }
+    },
+    "apiRoutes": {},
+    "name": "Unitree Robotics",
+    "url": "www.unitree.com",
+    "lang": "zh-CN",
+    "description": "Official news and updates from Unitree Robotics.",
+    "zh": {
+      "name": "宇树科技",
+      "description": "宇树科技官方新闻中心与最新动态。"
+    }
+  },
   "vcb-s": {
     "routes": {
       "/category/:cate": {
@@ -23483,139 +23465,6 @@ export default {
     "apiRoutes": {},
     "name": "快递 100",
     "url": "kuaidi100.com",
-    "lang": "zh-CN"
-  },
-  "landiannews": {
-    "routes": {
-      "/category/:slug": {
-        "path": "/category/:slug",
-        "name": "分类",
-        "url": "www.landiannews.com",
-        "maintainers": [
-          "cscnk52"
-        ],
-        "example": "/landiannews/category/sells",
-        "parameters": {
-          "slug": "分类名称"
-        },
-        "categories": [
-          "new-media"
-        ],
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": false,
-          "antiCrawler": false,
-          "supportRadar": true,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "radar": [
-          {
-            "source": [
-              "www.landiannews.com/:slug"
-            ],
-            "target": "/category/:slug"
-          },
-          {
-            "source": [
-              "www.landian.news/:slug"
-            ],
-            "target": "/category/:slug"
-          }
-        ],
-        "view": 0,
-        "location": "category.ts",
-        "module": () => import('@/routes/landiannews/category.ts')
-      },
-      "/": {
-        "path": "/",
-        "name": "首页",
-        "url": "www.landiannews.com",
-        "maintainers": [
-          "nczitzk",
-          "cscnk52"
-        ],
-        "example": "/landiannews",
-        "categories": [
-          "new-media"
-        ],
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": false,
-          "antiCrawler": false,
-          "supportRadar": true,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "radar": [
-          {
-            "source": [
-              "www.landiannews.com"
-            ],
-            "target": "/"
-          },
-          {
-            "source": [
-              "www.landian.news"
-            ],
-            "target": "/"
-          }
-        ],
-        "view": 0,
-        "location": "index.ts",
-        "module": () => import('@/routes/landiannews/index.ts')
-      },
-      "/tag/:slug": {
-        "path": "/tag/:slug",
-        "name": "标签",
-        "url": "www.landiannews.com",
-        "maintainers": [
-          "cscnk52"
-        ],
-        "example": "/landiannews/tag/linux-kernel",
-        "parameters": {
-          "slug": "标签名称"
-        },
-        "categories": [
-          "new-media"
-        ],
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": false,
-          "antiCrawler": false,
-          "supportRadar": true,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "radar": [
-          {
-            "source": [
-              "www.landiannews.com/archives/tag/:slug"
-            ],
-            "target": "/tag/:slug"
-          },
-          {
-            "source": [
-              "www.landian.news/archives/tag/:slug"
-            ],
-            "target": "/tag/:slug"
-          }
-        ],
-        "view": 0,
-        "location": "tag.ts",
-        "module": () => import('@/routes/landiannews/tag.ts')
-      }
-    },
-    "apiRoutes": {},
-    "name": "蓝点网",
-    "url": "landiannews.com",
-    "categories": [
-      "new-media"
-    ],
-    "description": "",
     "lang": "zh-CN"
   },
   "mangadex": {
@@ -74194,7 +74043,36 @@ export default {
   "idaily": {
     "routes": {
       "/:language?": {
-        "path": "/:language?",
+        "path": [
+          "/:language?",
+          "/today/:language?"
+        ],
+        "name": "每日环球视野",
+        "example": "/idaily",
+        "maintainers": [
+          "zphw",
+          "nczitzk"
+        ],
+        "parameters": {
+          "language": "语言，见下表，默认为简体中文"
+        },
+        "radar": [
+          {
+            "source": [
+              "idai.ly/"
+            ],
+            "target": "/"
+          }
+        ],
+        "description": "| 简体中文 | 繁体中文 |\n| -------- | -------- |\n| zh-hans  | zh-hant  |",
+        "location": "index.tsx",
+        "module": () => import('@/routes/idaily/index.tsx')
+      },
+      "/today/:language?": {
+        "path": [
+          "/:language?",
+          "/today/:language?"
+        ],
         "name": "每日环球视野",
         "example": "/idaily",
         "maintainers": [
@@ -159391,6 +159269,116 @@ export default {
     "url": "m.okjike.com",
     "lang": "zh-CN"
   },
+  "jin10": {
+    "routes": {
+      "/topic/:id": {
+        "path": "/topic/:id",
+        "categories": [
+          "finance"
+        ],
+        "view": 0,
+        "example": "/jin10/topic/397",
+        "parameters": {
+          "id": "N"
+        },
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "xnews.jin10.com/topic/:id"
+            ]
+          }
+        ],
+        "name": "主题文章",
+        "maintainers": [
+          "miles170"
+        ],
+        "url": "jin10.com/",
+        "location": "topic.ts",
+        "module": () => import('@/routes/jin10/topic.ts')
+      },
+      "/category/:id": {
+        "path": "/category/:id",
+        "categories": [
+          "finance"
+        ],
+        "view": 5,
+        "example": "/jin10/category/36",
+        "parameters": {
+          "id": "分类id，见下表"
+        },
+        "description": "| Name             | ID  |\n| ---------------- | --- |\n| 贵金属           | 1   |\n| 黄金             | 2   |\n| 白银             | 3   |\n| 钯金             | 4   |\n| 铂金             | 5   |\n| 石油             | 6   |\n| WTI 原油         | 7   |\n| 布伦特原油       | 8   |\n| 欧佩克           | 9   |\n| 页岩气           | 10  |\n| 原油市场报告     | 11  |\n| 外汇             | 12  |\n| 欧元             | 13  |\n| 英镑             | 14  |\n| 日元             | 15  |\n| 美元             | 16  |\n| 瑞郎             | 17  |\n| 人民币           | 18  |\n| 期货             | 36  |\n| 油脂油料         | 145 |\n| 钢矿             | 146 |\n| 煤炭             | 147 |\n| 化工             | 148 |\n| 有色             | 149 |\n| 谷物             | 150 |\n| 糖棉果蛋         | 151 |\n| 生猪             | 152 |\n| 碳排放           | 154 |\n| 数字货币         | 19  |\n| 数字人民币       | 107 |\n| 科技             | 22  |\n| 手机             | 23  |\n| 电动汽车         | 39  |\n| 芯片             | 40  |\n| 中国突破         | 41  |\n| 5G               | 42  |\n| 量子计算         | 43  |\n| 航空航天         | 158 |\n| 元宇宙           | 165 |\n| 人工智能         | 168 |\n| 地缘局势         | 24  |\n| 缅甸局势         | 44  |\n| 印巴纷争         | 45  |\n| 中东风云         | 46  |\n| 阿富汗局势       | 155 |\n| 俄乌冲突         | 167 |\n| 人物             | 25  |\n| 鲍威尔           | 47  |\n| 马斯克           | 48  |\n| 拉加德           | 49  |\n| 特朗普           | 50  |\n| 拜登             | 51  |\n| 巴菲特           | 157 |\n| 央行             | 26  |\n| 美联储           | 53  |\n| 中国央行         | 54  |\n| 欧洲央行         | 55  |\n| 日本央行         | 56  |\n| 货币政策调整     | 137 |\n| 英国央行         | 141 |\n| 澳洲联储         | 159 |\n| 新西兰联储       | 160 |\n| 加拿大央行       | 161 |\n| 美股             | 27  |\n| 财报             | 59  |\n| Reddit 散户动态  | 60  |\n| 个股动态         | 108 |\n| 港股             | 28  |\n| 美股回港         | 61  |\n| 交易所动态       | 62  |\n| 指数动态         | 63  |\n| 个股动态         | 109 |\n| A 股             | 29  |\n| 美股回 A         | 64  |\n| 券商分析         | 65  |\n| 板块异动         | 66  |\n| 大盘动态         | 67  |\n| 南北资金         | 68  |\n| 亚盘动态         | 69  |\n| IPO 信息         | 70  |\n| 个股动态         | 110 |\n| 北交所           | 166 |\n| 基金             | 30  |\n| 投行机构         | 31  |\n| 标普、惠誉、穆迪 | 71  |\n| 美银             | 72  |\n| 高盛             | 112 |\n| 疫情             | 32  |\n| 疫苗动态         | 73  |\n| 确诊数据         | 74  |\n| 新冠药物         | 113 |\n| 债券             | 33  |\n| 政策             | 34  |\n| 中国             | 75  |\n| 美国             | 76  |\n| 欧盟             | 77  |\n| 日本             | 78  |\n| 贸易、关税       | 79  |\n| 碳中和           | 80  |\n| 中国香港         | 81  |\n| 英国             | 120 |\n| 房地产动态       | 156 |\n| 经济数据         | 35  |\n| 中国             | 82  |\n| 美国             | 83  |\n| 欧盟             | 84  |\n| 日本             | 85  |\n| 公司             | 37  |\n| 特斯拉           | 86  |\n| 苹果             | 90  |\n| 独角兽           | 91  |\n| 谷歌             | 92  |\n| 华为             | 93  |\n| 阿里巴巴         | 94  |\n| 小米             | 95  |\n| 字节跳动         | 116 |\n| 腾讯             | 117 |\n| 微软             | 118 |\n| 百度             | 119 |\n| 美团             | 162 |\n| 滴滴             | 163 |\n| 中国恒大         | 164 |\n| 灾害事故         | 38  |\n| 地震             | 96  |\n| 爆炸             | 97  |\n| 海啸             | 98  |\n| 寒潮             | 99  |\n| 洪涝             | 100 |\n| 火灾             | 101 |\n| 矿难             | 102 |\n| 枪击案           | 103 |",
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "jin10.com/"
+            ],
+            "target": ""
+          }
+        ],
+        "name": "分类快讯",
+        "maintainers": [
+          "laampui"
+        ],
+        "url": "jin10.com/",
+        "location": "category.ts",
+        "module": () => import('@/routes/jin10/category.ts')
+      },
+      "/:important?": {
+        "path": "/:important?",
+        "categories": [
+          "finance"
+        ],
+        "view": 5,
+        "example": "/jin10",
+        "parameters": {
+          "important": "只看重要，任意值开启，留空关闭"
+        },
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "jin10.com/"
+            ],
+            "target": ""
+          }
+        ],
+        "name": "市场快讯",
+        "maintainers": [
+          "laampui"
+        ],
+        "url": "jin10.com/",
+        "location": "index.ts",
+        "module": () => import('@/routes/jin10/index.ts')
+      }
+    },
+    "apiRoutes": {},
+    "name": "金十数据",
+    "url": "jin10.com",
+    "lang": "zh-CN"
+  },
   "joshwcomeau": {
     "routes": {
       "/latest/:category?": {
@@ -160373,6 +160361,139 @@ export default {
       "shopping"
     ],
     "description": "Kleinanzeigen is a german marketplace for selling and buying locally, similar to Facebook Marketplace."
+  },
+  "landiannews": {
+    "routes": {
+      "/category/:slug": {
+        "path": "/category/:slug",
+        "name": "分类",
+        "url": "www.landiannews.com",
+        "maintainers": [
+          "cscnk52"
+        ],
+        "example": "/landiannews/category/sells",
+        "parameters": {
+          "slug": "分类名称"
+        },
+        "categories": [
+          "new-media"
+        ],
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportRadar": true,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "www.landiannews.com/:slug"
+            ],
+            "target": "/category/:slug"
+          },
+          {
+            "source": [
+              "www.landian.news/:slug"
+            ],
+            "target": "/category/:slug"
+          }
+        ],
+        "view": 0,
+        "location": "category.ts",
+        "module": () => import('@/routes/landiannews/category.ts')
+      },
+      "/": {
+        "path": "/",
+        "name": "首页",
+        "url": "www.landiannews.com",
+        "maintainers": [
+          "nczitzk",
+          "cscnk52"
+        ],
+        "example": "/landiannews",
+        "categories": [
+          "new-media"
+        ],
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportRadar": true,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "www.landiannews.com"
+            ],
+            "target": "/"
+          },
+          {
+            "source": [
+              "www.landian.news"
+            ],
+            "target": "/"
+          }
+        ],
+        "view": 0,
+        "location": "index.ts",
+        "module": () => import('@/routes/landiannews/index.ts')
+      },
+      "/tag/:slug": {
+        "path": "/tag/:slug",
+        "name": "标签",
+        "url": "www.landiannews.com",
+        "maintainers": [
+          "cscnk52"
+        ],
+        "example": "/landiannews/tag/linux-kernel",
+        "parameters": {
+          "slug": "标签名称"
+        },
+        "categories": [
+          "new-media"
+        ],
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportRadar": true,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "www.landiannews.com/archives/tag/:slug"
+            ],
+            "target": "/tag/:slug"
+          },
+          {
+            "source": [
+              "www.landian.news/archives/tag/:slug"
+            ],
+            "target": "/tag/:slug"
+          }
+        ],
+        "view": 0,
+        "location": "tag.ts",
+        "module": () => import('@/routes/landiannews/tag.ts')
+      }
+    },
+    "apiRoutes": {},
+    "name": "蓝点网",
+    "url": "landiannews.com",
+    "categories": [
+      "new-media"
+    ],
+    "description": "",
+    "lang": "zh-CN"
   },
   "last.fm": {
     "routes": {
@@ -172609,8 +172730,8 @@ export default {
           "nczitzk"
         ],
         "description": "::: tip\n更多热帖版面参见 [论坛](https://bbs.hupu.com)\n:::",
-        "location": "all.tsx",
-        "module": () => import('@/routes/hupu/all.tsx')
+        "location": "all.ts",
+        "module": () => import('@/routes/hupu/all.ts')
       },
       "/bbs/:id?/:order?": {
         "path": "/bbs/:id?/:order?",
