@@ -291,7 +291,7 @@
   "/7mmtv/:language?/:category?/:type?": [
     "nczitzk"
   ],
-  "/80lv/articles/:category?": [
+  "/80.lv/articles/:category?": [
     "ljh12138164"
   ],
   "/8kcos/cat/:cat?": [
@@ -8186,6 +8186,9 @@
   ],
   "/nmc/weatheralarm/:province?": [
     "ylc395"
+  ],
+  "/nmefc/climate-watch": [
+    "pseudoyu"
   ],
   "/nmtv/column/:id?": [
     "nczitzk"
