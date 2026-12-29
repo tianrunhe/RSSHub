@@ -36,6 +36,8 @@ const config: KnipConfig = {
         'scripts/workflow/test-route/{identify,test}.mjs',
         // Copied into the image and run by the Dockerfile
         'scripts/docker/minify-docker.js',
+        // Run in the image by .github/workflows/docker-test.yml
+        'scripts/docker/check-runtime.mjs',
         // Invoked by Vercel during deployment
         ...('installCommand' in vercelConfig && vercelConfig.installCommand === `node ${vercelInstallScript}` ? [`${vercelInstallScript}!`] : []),
     ],
