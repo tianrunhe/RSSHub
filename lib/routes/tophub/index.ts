@@ -58,27 +58,30 @@ async function handler(ctx) {
 
     const title = [container.find('.cc-cd-lb span').first().text().trim(), container.find('.cc-cd-sb-st').first().text().trim()].filter(Boolean).join(' - ');
 
-    const out = container
-        .find('.cc-cd-cb-l > a')
+    const entries = container
+        .find('.cc-cd-cb-l > a[href]')
         .toArray()
-        .filter((element) => shouldIncludeItem($(element).find('.e').text().trim(), threshold))
-        .map((e) => {
-            const itemTitle = $(e).find('.t').text().trim();
-            const itemLink = $(e).attr('href');
-            const heatRate = $(e).find('.e').text().trim();
+        .map((element) => ({
+            title: $(element).find('.t').text(),
+            href: $(element).attr('href') ?? '',
+            heatRate: $(element).find('.e').text().trim(),
+        }))
+        .filter(({ title, href }) => title && href);
 
-            return {
-                title: heatRate ? `${itemTitle} (${heatRate})` : itemTitle,
-                link: itemLink ? new URL(itemLink, rootUrl).href : link,
-            };
-        });
+    const item = entries
+        .filter(({ heatRate }) => shouldIncludeItem(heatRate, threshold))
+        .map(({ title, href, heatRate }) => ({
+            title: heatRate ? `${title} (${heatRate})` : title,
+            link: new URL(href, rootUrl).href,
+        }));
 
     return {
         title,
         description: container.find('.i-h').first().text().trim(),
         image: container.find('.cc-cd-lb img').attr('src'),
         link,
-        item: out,
+        item,
+        allowEmpty: threshold > 0 && entries.length > 0 && item.length === 0,
     };
 }
 
